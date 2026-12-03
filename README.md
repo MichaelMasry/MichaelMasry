@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm a software developer who enjoys building practical applications that make everyday workflows easier. I'm currently exploring machine learning and building scheduling tools.
+
+**Core tech stack:** Python, Java
+
+**Portfolio:** [GitHub projects](https://github.com/MichaelMasry?tab=repositories)
+
 <!--
 **MichaelMasry/MichaelMasry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
