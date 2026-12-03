@@ -19,7 +19,7 @@ Support Engineer focused on **[Enterprise Customer Support, Ubuntu Systems, Clou
 - 🔭 **Currently working on:** Automated cloud deployments and Knowledge Base Articles Automation
 - 🌱 **Exploring:** Charms and Rocks
 - 💬 **Ask me about:** Ubuntu Desktop/Server, OpenStack, Kubernetes.
-- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/your-profile).
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/michael-masry/).
 
 ---
 
